@@ -177,6 +177,8 @@
 <a name="tgMagazines"></a>
 <h2>Magazine Publications</h2>
 
+<dl><dt><strong>Back to reality: LLMs target responsiveness, not correctness (in Greek)</strong></dt><dd>H. Georgiou.<br /><em>Article in the Hellenic Informatics Union (HIU) monthly bulletin ("Πληροφορικός"), <a href="https://www.epe.org.gr/periodiki-ekdosi-tis-epe-o-pliroforikos" target="_blank">Issue 33, November 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
+
 <dl><dt><strong>The A.I. 'slowdown' is a fraud and legal charges are already overdue</strong></dt><dd>H. Georgiou.<br /><em>Article in The Political Prism, <a href="https://medium.com/@xgeorgio" target="_blank">8 Oct 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
 
 <dl><dt><strong>The big tech's A.I. 'slowdown' is not self-reflection. It's corporate audacity and histrionics</strong></dt><dd>H. Georgiou.<br /><em>Article in Illumination, <a href="https://medium.com/@xgeorgio" target="_blank">5 Oct 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
@@ -189,7 +191,7 @@
 
 <dl><dt><strong>Meet Harris Georgiou – An Interview</strong></dt><dd>Bold Journey, June 2026<br /><a href="https://boldjourney.com/meet-harris-georgiou" target="_blank"></a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
 
-<dl><dt><strong>Debunking Sam Altman’s statement on A.I. needs 'similar to a human’s brain' (in Greek)</strong></dt><dd>H. Georgiou.<br /><em>Article in the Hellenic Informatics Union (HIU) monthly bulletin ("Πληροφορικός"), <a href="https://www.epe.org.gr/periodiki-ekdosi-tis-epe-o-pliroforikos" target="_blank">Issue 32, Jul 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
+<dl><dt><strong>Debunking Sam Altman’s statement on A.I. needs 'similar to a human’s brain' (in Greek)</strong></dt><dd>H. Georgiou.<br /><em>Article in the Hellenic Informatics Union (HIU) monthly bulletin ("Πληροφορικός"), <a href="https://www.epe.org.gr/periodiki-ekdosi-tis-epe-o-pliroforikos" target="_blank">Issue 32, July 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
 
 <dl><dt><strong>Can the CIA Really Detect a Downed Pilot's Heartbeat From Miles Away?</strong></dt><dd>H. Georgiou.<br /><em>Article in The Political Prism, <a href="https://medium.com/@xgeorgio" target="_blank">17 Apr 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
 
