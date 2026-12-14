@@ -28,7 +28,7 @@
 
 <h2>Conference Publications</h2>
 
-<dl><dt><strong>Probabilistic models for live victim extrications in Urban Search and Rescue operations after earthquakes</strong></dt><dd>H. Georgiou.<br /><em> <a href="https://veltion.ntua.gr/isdtde/conferences/hazards2026.html" target="_blank">1st International Conference on Hazard Assessment, Zonation, Awareness, Response and Safety (HAZARDS ‘26)</a>, 17–19 December 2026 @ Athens, Greece. <a href="#" target="_blank">online Proceedings</a></em><br />[<img src="../images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> / <a href="#" target="_blank">presentation</a>]</dd></dl>
+<dl><dt><strong>Probabilistic models for live victim extrications in Urban Search and Rescue operations after earthquakes</strong></dt><dd>H. Georgiou.<br /><em> <a href="https://veltion.ntua.gr/isdtde/conferences/hazards2026.html" target="_blank">1st International Conference on Hazard Assessment, Zonation, Awareness, Response and Safety (HAZARDS ‘26)</a>, 17–19 December 2026 @ Athens, Greece.<br />[<img src="../images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" />[<a href="https://doi.org/10.5281/zenodo.25178894" target="_blank">presentation</a>]
 
 <dl><dt><strong>Trustworthiness, ethics and the crucial role of open-source AI</strong></dt><dd>H. Georgiou.<br /><em> <a href="https://2026.fosscomm.gr/" target="_blank">19th Pan-Hellenic FOSS Communities Meeting (FOSSCOMM ‘26)</a>, 31/Oct–1/Nov 2026 @ Athens, Greece. <a href="https://doi.org/10.5281/zenodo.23757067" target="_blank">DOI:10.5281/zenodo.23757067</a></em><br />[<img src="../images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> / <a href="https://doi.org/10.5281/zenodo.23757067" target="_blank">presentation</a>]</dd></dl>
 
