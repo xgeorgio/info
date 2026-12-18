@@ -177,6 +177,8 @@
 <a name="tgMagazines"></a>
 <h2>Magazine Publications</h2>
 
+<dl><dt><strong>The recent cyberattacks in Greece reveal a global mess. Here is the deal</strong></dt><dd>H. Georgiou.<br /><em>Article in Technology Hits, <a href="https://medium.com/@xgeorgio" target="_blank">18 Dec 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
+
 <dl><dt><strong>Is Sam Altman right about (not) owning RAM? Here is the breakdown</strong></dt><dd>H. Georgiou.<br /><em>Article in A.I. Advances Briefs, <a href="https://medium.com/@xgeorgio" target="_blank">10 Nov 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
 
 <dl><dt><strong>Back to reality: LLMs target responsiveness, not correctness (in Greek)</strong></dt><dd>H. Georgiou.<br /><em>Article in the Hellenic Informatics Union (HIU) monthly bulletin ("Πληροφορικός"), <a href="https://www.epe.org.gr/periodiki-ekdosi-tis-epe-o-pliroforikos" target="_blank">Issue 33, October 2026</a></em><br />[<img src="images/PDF4.gif" alt="(pdf)" width="15" height="16" border="0" /> <a href="#" target="_blank">download</a>].</dd></dl>
